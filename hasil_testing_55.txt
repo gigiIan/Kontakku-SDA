@@ -1,0 +1,61 @@
+test_01_daftar_awal_kosong (test_manajemen_kontak.TestContactLinkedList.test_01_daftar_awal_kosong) ... ok
+test_02_tambah_satu_kontak (test_manajemen_kontak.TestContactLinkedList.test_02_tambah_satu_kontak) ... ok
+test_03_tambah_di_awal (test_manajemen_kontak.TestContactLinkedList.test_03_tambah_di_awal) ... ok
+test_04_nomor_duplikat_ditolak (test_manajemen_kontak.TestContactLinkedList.test_04_nomor_duplikat_ditolak) ... ok
+test_05_nama_kosong_ditolak (test_manajemen_kontak.TestContactLinkedList.test_05_nama_kosong_ditolak) ... ok
+test_06_nomor_bukan_digit_ditolak (test_manajemen_kontak.TestContactLinkedList.test_06_nomor_bukan_digit_ditolak) ... ok
+test_07_nomor_terlalu_pendek_ditolak (test_manajemen_kontak.TestContactLinkedList.test_07_nomor_terlalu_pendek_ditolak) ... ok
+test_08_nomor_terlalu_panjang_ditolak (test_manajemen_kontak.TestContactLinkedList.test_08_nomor_terlalu_panjang_ditolak) ... ok
+test_09_email_tidak_valid_ditolak (test_manajemen_kontak.TestContactLinkedList.test_09_email_tidak_valid_ditolak) ... ok
+test_10_kategori_tidak_valid_ditolak (test_manajemen_kontak.TestContactLinkedList.test_10_kategori_tidak_valid_ditolak) ... ok
+test_11_cari_nomor (test_manajemen_kontak.TestContactLinkedList.test_11_cari_nomor) ... ok
+test_12_cari_nama_tanpa_case_sensitive (test_manajemen_kontak.TestContactLinkedList.test_12_cari_nama_tanpa_case_sensitive) ... ok
+test_13_cari_nama_duplikat (test_manajemen_kontak.TestContactLinkedList.test_13_cari_nama_duplikat) ... ok
+test_14_kata_kunci_spasi_ditolak (test_manajemen_kontak.TestContactLinkedList.test_14_kata_kunci_spasi_ditolak) ... ok
+test_15_mode_cari_tidak_valid (test_manajemen_kontak.TestContactLinkedList.test_15_mode_cari_tidak_valid) ... ok
+test_16_hapus_head (test_manajemen_kontak.TestContactLinkedList.test_16_hapus_head) ... ok
+test_17_hapus_node_tengah (test_manajemen_kontak.TestContactLinkedList.test_17_hapus_node_tengah) ... ok
+test_18_hapus_node_akhir (test_manajemen_kontak.TestContactLinkedList.test_18_hapus_node_akhir) ... ok
+test_19_hapus_data_tidak_ada (test_manajemen_kontak.TestContactLinkedList.test_19_hapus_data_tidak_ada) ... ok
+test_20_update_kontak (test_manajemen_kontak.TestContactLinkedList.test_20_update_kontak) ... ok
+test_21_update_nomor_tetap (test_manajemen_kontak.TestContactLinkedList.test_21_update_nomor_tetap) ... ok
+test_22_update_nomor_milik_orang_lain_ditolak (test_manajemen_kontak.TestContactLinkedList.test_22_update_nomor_milik_orang_lain_ditolak) ... ok
+test_23_update_data_tidak_ditemukan (test_manajemen_kontak.TestContactLinkedList.test_23_update_data_tidak_ditemukan) ... ok
+test_24_dataset_1000 (test_manajemen_kontak.TestContactLinkedList.test_24_dataset_1000) ... ok
+test_25_kategori_lainnya_meminta_nama (test_manajemen_kontak.TestContactLinkedList.test_25_kategori_lainnya_meminta_nama) ... ok
+test_26_kategori_lainnya_tidak_boleh_kosong (test_manajemen_kontak.TestContactLinkedList.test_26_kategori_lainnya_tidak_boleh_kosong) ... ok
+test_27_kategori_lainnya_batas_karakter (test_manajemen_kontak.TestContactLinkedList.test_27_kategori_lainnya_batas_karakter) ... ok
+test_28_kategori_standar_tetap_berfungsi (test_manajemen_kontak.TestContactLinkedList.test_28_kategori_standar_tetap_berfungsi) ... ok
+test_29_ubah_ke_kategori_lainnya (test_manajemen_kontak.TestContactLinkedList.test_29_ubah_ke_kategori_lainnya) ... ok
+test_30_ubah_dari_kustom_ke_standar (test_manajemen_kontak.TestContactLinkedList.test_30_ubah_dari_kustom_ke_standar) ... ok
+test_31_nomor_invalid_tetap_ditolak_untuk_kustom (test_manajemen_kontak.TestContactLinkedList.test_31_nomor_invalid_tetap_ditolak_untuk_kustom) ... ok
+test_32_email_invalid_tetap_ditolak_untuk_kustom (test_manajemen_kontak.TestContactLinkedList.test_32_email_invalid_tetap_ditolak_untuk_kustom) ... ok
+test_33_menu_tambah_kategori_kustom (test_manajemen_kontak.TestContactLinkedList.test_33_menu_tambah_kategori_kustom) ... ok
+test_34_menu_ubah_kategori_kustom_dan_tampilkan (test_manajemen_kontak.TestContactLinkedList.test_34_menu_ubah_kategori_kustom_dan_tampilkan) ... ok
+test_35_hapus_pada_daftar_kosong (test_pertemuan14.TestPertemuan14.test_35_hapus_pada_daftar_kosong) ... ok
+test_36_hapus_node_satu_satunya (test_pertemuan14.TestPertemuan14.test_36_hapus_node_satu_satunya) ... ok
+test_37_nomor_batas_minimum_8_digit (test_pertemuan14.TestPertemuan14.test_37_nomor_batas_minimum_8_digit) ... ok
+test_38_nomor_batas_maksimum_15_digit (test_pertemuan14.TestPertemuan14.test_38_nomor_batas_maksimum_15_digit) ... ok
+test_39_angka_unicode_non_ascii_ditolak (test_pertemuan14.TestPertemuan14.test_39_angka_unicode_non_ascii_ditolak) ... ok
+test_40_kategori_kustom_batas_40_karakter_diterima (test_pertemuan14.TestPertemuan14.test_40_kategori_kustom_batas_40_karakter_diterima) ... ok
+test_41_kategori_kustom_karakter_kontrol_ditolak (test_pertemuan14.TestPertemuan14.test_41_kategori_kustom_karakter_kontrol_ditolak) ... ok
+test_42_update_email_invalid_tidak_merusak_data (test_pertemuan14.TestPertemuan14.test_42_update_email_invalid_tidak_merusak_data) ... ok
+test_43_update_nomor_duplikat_tidak_merusak_data (test_pertemuan14.TestPertemuan14.test_43_update_nomor_duplikat_tidak_merusak_data) ... ok
+test_44_kata_kunci_spasi_ditolak (test_pertemuan14.TestPertemuan14.test_44_kata_kunci_spasi_ditolak) ... ok
+test_45_nama_kembar_dengan_nomor_berbeda_diperbolehkan (test_pertemuan14.TestPertemuan14.test_45_nama_kembar_dengan_nomor_berbeda_diperbolehkan) ... ok
+test_46_nomor_lama_dapat_didaftarkan_setelah_update (test_pertemuan14.TestPertemuan14.test_46_nomor_lama_dapat_didaftarkan_setelah_update) ... ok
+test_47_menu_update_nomor_tidak_ada_tidak_meminta_data_baru (test_pertemuan14.TestPertemuan14.test_47_menu_update_nomor_tidak_ada_tidak_meminta_data_baru) ... ok
+test_48_menu_update_nomor_invalid_ditolak_sebelum_data_baru (test_pertemuan14.TestPertemuan14.test_48_menu_update_nomor_invalid_ditolak_sebelum_data_baru) ... ok
+test_49_menu_tidak_valid_lalu_keluar (test_pertemuan14.TestPertemuan14.test_49_menu_tidak_valid_lalu_keluar) ... ok
+test_50_menu_kosong_tampilkan_pesan (test_pertemuan14.TestPertemuan14.test_50_menu_kosong_tampilkan_pesan) ... ok
+test_51_alur_cli_tambah_custom_cari_hapus_tampil (test_pertemuan14.TestPertemuan14.test_51_alur_cli_tambah_custom_cari_hapus_tampil) ... ok
+test_52_input_terputus_keluar_tanpa_traceback (test_pertemuan14.TestPertemuan14.test_52_input_terputus_keluar_tanpa_traceback) ... ok
+test_53_nomor_tetap_tidak_memanggil_cari_duplikat_kedua (test_optimasi.TestOptimasiPertemuan15.test_53_nomor_tetap_tidak_memanggil_cari_duplikat_kedua) ... ok
+test_54_nomor_baru_unik_diterima (test_optimasi.TestOptimasiPertemuan15.test_54_nomor_baru_unik_diterima) ... ok
+test_55_nomor_baru_duplikat_ditolak (test_optimasi.TestOptimasiPertemuan15.test_55_nomor_baru_duplikat_ditolak) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 0.947s
+
+OK
+Masukkan data kontak:

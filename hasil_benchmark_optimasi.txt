@@ -1,0 +1,8 @@
+Python: 3.13.5 | OS: Linux-6.18.64-x86_64-with-glibc2.41
+Pengukuran: median dari 7 sampel, satuan ms/update; target di node terakhir; nomor tidak berubah.
+Dataset sintetis dibangun langsung, di luar durasi benchmark.
+n	baseline_ms	optimized_ms	improvement_pct
+100	0.01070	0.00407	62.0%
+1000	0.05940	0.03980	33.0%
+5000	0.29734	0.15013	49.5%
+10000	0.59399	0.30539	48.6%
